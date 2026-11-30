@@ -50,7 +50,7 @@ El panel se encuentra publicado en Streamlit Community Cloud.
 
 ## Evidencia visual
 
-![Captura del dashboard](<img width="1906" height="982" alt="image" src="https://github.com/user-attachments/assets/3574f714-ad8f-444d-b6bb-f8477ed92e39" />
-)
+![Captura del dashboard]
+<img width="1894" height="922" alt="image" src="https://github.com/user-attachments/assets/92b9e4d5-95ed-49bb-8fc9-ae3f4b136d32" />
 
 
