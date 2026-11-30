@@ -49,4 +49,5 @@ El dashboard se encuentra publicado en Streamlit Community Cloud:
 
 ## Evidencia visual
 
-Pendiente de incorporar la captura de pantalla real del dashboard publicado.
+<img width="1906" height="982" alt="image" src="https://github.com/user-attachments/assets/3574f714-ad8f-444d-b6bb-f8477ed92e39" />
+
